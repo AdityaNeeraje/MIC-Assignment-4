@@ -2,58 +2,111 @@
 \begin{enumerate}
     \item \begin{figure}[H]
         \centering
-        \includegraphics[width=0.5\textwidth]{../Q1/hands.png}
+        \includegraphics[width=0.5\textwidth]{../q1/hands.png}
         \caption{Initial Shapes}
     \end{figure}
     \item \begin{figure}[H]
         \centering
-        \includegraphics[width=0.5\textwidth]{../Q1/aligned_images_code11.png}
+        \includegraphics[width=0.5\textwidth]{../q1/aligned_images_code11.png}
         \caption{Aligned Shapes with Code11}
     \end{figure}
     \begin{figure}[H]
         \centering
-        \includegraphics[width=0.5\textwidth]{../Q1/aligned_images_code22.png}
+        \includegraphics[width=0.5\textwidth]{../q1/aligned_images_code22.png}
         \caption{Aligned Shapes with Code22}
     \end{figure}
 
 \begin{figure}[H]
         \centering
-        \includegraphics[width=0.5\textwidth]{../Q1/mean_image_code11.png}
+        \includegraphics[width=0.5\textwidth]{../q1/mean_image_code11.png}
         \caption{Mean Image with Code11}
     \end{figure}
     \begin{figure}[H]
         \centering
-        \includegraphics[width=0.5\textwidth]{../Q1/mean_image_code22.png}
+        \includegraphics[width=0.5\textwidth]{../q1/mean_image_code22.png}
         \caption{Mean Image with Code22}
+    \end{figure}
+    \item The top 3 eigenvalues with code11 are 0.10590852 0.01696868 0.00775063.
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.5\textwidth]{../q1/eigenvalues_code11.png}
+        \caption{Eigenvalues with Code11}
+    \end{figure}
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.5\textwidth]{../q1/top_3_eigenvalues_code11.png}
+        \caption{Top 3 Eigenvalues with Code11}
+    \end{figure}
+    The top 3 eigenvalues with code22 are 0.01455073 0.00391514 0.00179951. It makes sense that these seem similar to the eigenvalues of code11 shifted to the right by one place, since one eigenvalue of 1 might have been magnified due to scale differences.
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.5\textwidth]{../q1/eigenvalues_code22.png}
+        \caption{Eigenvalues with Code22}
+    \end{figure}
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.5\textwidth]{../q1/top_3_eigenvalues_code22.png}
+        \caption{Top 3 Eigenvalues with Code22}
     \end{figure}
     \item \begin{figure}[H]
         \centering
-        \includegraphics[width=0.9\textwidth]{../Q1/variation_1_code22.png}
+        \includegraphics[width=0.9\textwidth]{../q1/variation_1_code22.png}
         \caption{Max and Min along First Principal Component with Code22}
     \end{figure}
     \begin{figure}[H]
         \centering
-        \includegraphics[width=0.9\textwidth]{../Q1/variation_2_code22.png}
+        \includegraphics[width=0.9\textwidth]{../q1/variation_2_code22.png}
         \caption{Max and Min along Second Principal Component with Code22}
     \end{figure}
     \begin{figure}[H]
         \centering
-        \includegraphics[width=0.9\textwidth]{../Q1/variation_3_code22.png}
+        \includegraphics[width=0.9\textwidth]{../q1/variation_3_code22.png}
         \caption{Max and Min along Third Principal Component with Code22}
     \end{figure}
 \begin{figure}[H]
         \centering
-        \includegraphics[width=0.9\textwidth]{../Q1/variation_1_code11.png}
+        \includegraphics[width=0.9\textwidth]{../q1/variation_1_code11.png}
         \caption{Max and Min along First Principal Component with Code11}
     \end{figure}
     \begin{figure}[H]
         \centering
-        \includegraphics[width=0.9\textwidth]{../Q1/variation_2_code11.png}
+        \includegraphics[width=0.9\textwidth]{../q1/variation_2_code11.png}
         \caption{Max and Min along Second Principal Component with Code11}
     \end{figure}
     \begin{figure}[H]
         \centering
-        \includegraphics[width=0.9\textwidth]{../Q1/variation_3_code11.png}
+        \includegraphics[width=0.9\textwidth]{../q1/variation_3_code11.png}
         \caption{Max and Min along Third Principal Component with Code11}
+    \end{figure}
+    There is not much difference between these eigenvector-like figures themselves, except that the max and min have been flipped. This is immaterial, since eigenvectors can have their direction flipped arbitrarily.
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.9\textwidth]{../q1/Mean+-2std_Eigenvector_1_code22.png}
+        \caption{Mean $\pm$ 2 std along First Principal Component with Code22}
+    \end{figure}
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.9\textwidth]{../q1/Mean+-2std_Eigenvector_2_code22.png}
+        \caption{Mean $\pm$ 2 std along Second Principal Component with Code22}
+    \end{figure}
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.9\textwidth]{../q1/Mean+-2std_Eigenvector_3_code22.png}
+        \caption{Mean $\pm$ 2 std along Third Principal Component with Code22}
+    \end{figure}
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.9\textwidth]{../q1/Mean+-2std_Eigenvector_1_code11.png}
+        \caption{Mean $\pm$ 2 std along First Principal Component with Code11}
+    \end{figure}
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.9\textwidth]{../q1/Mean+-2std_Eigenvector_2_code11.png}
+        \caption{Mean $\pm$ 2 std along Second Principal Component with Code11}
+    \end{figure}
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.9\textwidth]{../q1/Mean+-2std_Eigenvector_3_code11.png}
+        \caption{Mean $\pm$ 2 std along Third Principal Component with Code11}
     \end{figure}
 \end{enumerate}

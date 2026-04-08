@@ -1,0 +1,73 @@
+\section{Question 3}
+\subsection{Procrustes Distance and Preshape Representation}
+Let $X_i \in \mathbb{R}^{N \times 2}$ denote the $i$-th pointset. Each pointset is transformed into preshape form by:
+\begin{enumerate}
+    \item subtracting its centroid,
+    \item dividing by its Frobenius norm.
+\end{enumerate}
+
+After this preprocessing, translation and scale are removed. For a current mean shape $Z$, the standard Procrustes distance is
+\[
+ d_P(Z, X_i) = \min_{R_i \in SO(2)} \| Z - X_i R_i \|_F.
+\]
+
+\subsection{Part (a): Mean by Sum of Squared Procrustes Distances}
+\[
+\min_{Z,\{R_i\}} \sum_{i=1}^{M} \| Z - X_i R_i \|_F^2
+\quad \text{subject to} \quad \|Z\|_F = 1
+\]
+
+\subsection{Part (b): Robust Mean by Sum of Procrustes Distances}
+\[
+\min_{Z,\{R_i\}} \sum_{i=1}^{M} \| Z - X_i R_i \|_F
+\quad \text{subject to} \quad \|Z\|_F = 1
+\]
+
+\subsection{Results}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth]{./../q3/output/squared.png}
+    \caption{Mean shape using squared Procrustes distances}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth]{./../q3/output/linear.png}
+    \caption{Robust mean shape using Procrustes distances}
+\end{figure}
+
+
+\subsection{Discussion}
+Let $d_i^{(2)}$ denote the distance from shape $X_i$ to the mean estimated by minimizing the sum of squared distances, and let $d_i^{(1)}$ denote the distance from shape $X_i$ to the robust mean estimated by minimizing the sum of distances.
+\subsubsection*{Summary Statistics}
+\begin{center}
+\begin{tabular}{lcc}
+\hline
+Metric & L2 Mean & L1 Mean \\
+\hline
+Sum of distances & 78.4596 & 75.8089 \\
+Sum of squared distances & 28.0647 & 29.0928 \\
+Mean distance & 0.2198 & 0.2123 \\
+Median distance & 0.1635 & 0.1435 \\
+Max distance & 0.9539 & 0.9902 \\
+\hline
+\end{tabular}
+\end{center}
+\subsubsection*{Objective Comparison}
+\begin{itemize}
+    \item L2 objective at L2 mean: $28.0647$
+    \item L2 objective at L1 mean: $29.0928$
+    \item L1 objective at L2 mean: $78.4596$
+    \item L1 objective at L1 mean: $75.8089$
+\end{itemize}
+\subsubsection*{Largest Distances}
+\begin{itemize}
+    \item L2 mean: $[0.8687,\ 0.8925,\ 0.8966,\ 0.9178,\ 0.9539]$
+    \item L1 mean: $[0.9090,\ 0.9381,\ 0.9431,\ 0.9631,\ 0.9902]$
+\end{itemize}
+\subsubsection*{Interpretation}
+As expected, the estimator from part (a) yields the smaller value of the squared objective $\sum_i d_i^2$, while the estimator from part (b) yields the smaller value of the linear objective $\sum_i d_i$.
+To assess robustness, we examine the distribution of distances. The L1-based estimator has a lower mean and median distance, indicating that it provides a better fit for the majority of shapes.
+However, the largest distances are slightly higher for the L1 estimator. This indicates that the robust estimator does not necessarily minimize extreme deviations, but instead reduces the overall influence of outliers by optimizing a linear objective rather than a quadratic one.
+Thus, robustness is reflected in improved central tendency rather than in minimizing the maximum deviation.

@@ -1,0 +1,144 @@
+\section{Question 2}
+\begin{enumerate}
+    \item On plotting a histogram, it was obvious most intensities were very close to 0 or 1, so I segment the image by simply thresholding at 0.5. I find the set of boundary points by checking if two of its 4-connected neighbors have different labels. An example output is shown below.
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.5\textwidth]{../q2/img145_boundary.png}
+        \caption{Segmentation and boundary points}
+    \end{figure}
+    I also verified that the "centers" of the segmented objects were very similar, by printing out the means along axis 0 of all the boundary points, which were all around pixel 127, 127. I first compute one candidate inner point (the closest point to the origin), and then run a flood fill algorithm to find all the inner boundary points.\\
+    Now, for every angle in a particular linspace, I find the inner and outer boundary points that are closest to the line at that angle, and select them.
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.5\textwidth]{../q2/selected_points/001_selected_points.png}
+        \caption{Selected boundary points for Image 1}
+    \end{figure}
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.5\textwidth]{../q2/selected_points/002_selected_points.png}
+        \caption{Selected boundary points for Image 2}
+    \end{figure}
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.5\textwidth]{../q2/selected_points/003_selected_points.png}
+        \caption{Selected boundary points for Image 3}
+    \end{figure}
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.5\textwidth]{../q2/selected_points/004_selected_points.png}
+        \caption{Selected boundary points for Image 4}
+    \end{figure}
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.5\textwidth]{../q2/selected_points/005_selected_points.png}
+        \caption{Selected boundary points for Image 5}
+    \end{figure}
+    \item \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.5\textwidth]{../q2/boundary_points.png}
+        \caption{All Pointsets}
+    \end{figure}
+    \item \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.5\textwidth]{../q2/mean_image_code22.png}
+        \caption{Mean Shape with Code22}
+    \end{figure}
+\begin{figure}[H]
+        \centering
+        \includegraphics[width=0.5\textwidth]{../q2/mean_image_code11.png}
+        \caption{Mean Shape with Code11}
+    \end{figure}
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.5\textwidth]{../q2/aligned_images_code22.png}
+        \caption{All Aligned Images with Code22}
+    \end{figure}    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.5\textwidth]{../q2/aligned_images_code11.png}
+        \caption{All Aligned Images with Code11}
+    \end{figure}
+    \item Top 3 eigenvalues with code22: 0.00150614 0.00074918 0.00051287
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.5\textwidth]{../q2/eigenvalues_code22.png}
+        \caption{Eigenvalues with Code22}
+    \end{figure}
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.5\textwidth]{../q2/top_3_eigenvalues_code22.png}
+        \caption{Top 3 Eigenvalues with Code22}
+    \end{figure}
+    Top 3 eigenvalues with code11: 7788.78303413  553.9381598   205.83573402.
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.5\textwidth]{../q2/eigenvalues_code11.png}
+        \caption{Eigenvalues with Code11}
+    \end{figure}
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.5\textwidth]{../q2/top_3_eigenvalues_code11.png}
+        \caption{Top 3 Eigenvalues with Code11}
+    \end{figure}
+    \item \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.9\textwidth]{../q2/variation_1_code22.png}
+        \caption{Max and Min along First Principal Component with Code22}
+    \end{figure}
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.9\textwidth]{../q2/variation_2_code22.png}
+        \caption{Max and Min along Second Principal Component with Code22}
+    \end{figure}
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.9\textwidth]{../q2/variation_3_code22.png}
+        \caption{Max and Min along Third Principal Component with Code22}
+    \end{figure}
+\begin{figure}[H]
+        \centering
+        \includegraphics[width=0.9\textwidth]{../q2/variation_1_code11.png}
+        \caption{Max and Min along First Principal Component with Code11}
+    \end{figure}
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.9\textwidth]{../q2/variation_2_code11.png}
+        \caption{Max and Min along Second Principal Component with Code11}
+    \end{figure}
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.9\textwidth]{../q2/variation_3_code11.png}
+        \caption{Max and Min along Third Principal Component with Code11}
+    \end{figure}
+    Here, the effect of scale in being the first eigenvalue is very evident. The first principal component seems to capture the scale variation, while the second and third seem to capture some sort of "stretching" along different axes.
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.9\textwidth]{../q2/Mean+-2std_Eigenvector_1_code22.png}
+        \caption{Mean $\pm$ 2 std along First Principal Component with Code22}
+    \end{figure}
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.9\textwidth]{../q2/Mean+-2std_Eigenvector_2_code22.png}
+        \caption{Mean $\pm$ 2 std along Second Principal Component with Code22}
+    \end{figure}
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.9\textwidth]{../q2/Mean+-2std_Eigenvector_3_code22.png}
+        \caption{Mean $\pm$ 2 std along Third Principal Component with Code22}
+    \end{figure}
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.9\textwidth]{../q2/Mean+-2std_Eigenvector_1_code11.png}
+        \caption{Mean $\pm$ 2 std along First Principal Component with Code11}
+    \end{figure}
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.9\textwidth]{../q2/Mean+-2std_Eigenvector_2_code11.png}
+        \caption{Mean $\pm$ 2 std along Second Principal Component with Code11}
+    \end{figure}
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.9\textwidth]{../q2/Mean+-2std_Eigenvector_3_code11.png}
+        \caption{Mean $\pm$ 2 std along Third Principal Component with Code11}
+    \end{figure}
+    
+\end{enumerate}

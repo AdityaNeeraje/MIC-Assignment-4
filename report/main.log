@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2024.9.13)  1 APR 2026 05:15
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2024.9.13)  3 APR 2026 21:58
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -842,87 +842,443 @@ File: umsb.fd 2013/01/14 v3.01 AMS symbols B
  [1
 
 {/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}] (./q1/q1.tex
-<../Q1/hands.png, id=22, 462.528pt x 346.896pt>
-File: ../Q1/hands.png Graphic file (type png)
-<use ../Q1/hands.png>
-Package pdftex.def Info: ../Q1/hands.png  used on input line 5.
+<../q1/hands.png, id=63, 462.528pt x 346.896pt>
+File: ../q1/hands.png Graphic file (type png)
+<use ../q1/hands.png>
+Package pdftex.def Info: ../q1/hands.png  used on input line 5.
 (pdftex.def)             Requested size: 215.90616pt x 161.92957pt.
-<../Q1/aligned_images_code11.png, id=24, 462.528pt x 346.896pt>
-File: ../Q1/aligned_images_code11.png Graphic file (type png)
-<use ../Q1/aligned_images_code11.png>
-Package pdftex.def Info: ../Q1/aligned_images_code11.png  used on input line 10.
+<../q1/aligned_images_code11.png, id=65, 462.528pt x 346.896pt>
+File: ../q1/aligned_images_code11.png Graphic file (type png)
+<use ../q1/aligned_images_code11.png>
+Package pdftex.def Info: ../q1/aligned_images_code11.png  used on input line 10.
 (pdftex.def)             Requested size: 215.90616pt x 161.92957pt.
-<../Q1/aligned_images_code22.png, id=25, 462.528pt x 346.896pt>
-File: ../Q1/aligned_images_code22.png Graphic file (type png)
-<use ../Q1/aligned_images_code22.png>
-Package pdftex.def Info: ../Q1/aligned_images_code22.png  used on input line 15.
+<../q1/aligned_images_code22.png, id=66, 462.528pt x 346.896pt>
+File: ../q1/aligned_images_code22.png Graphic file (type png)
+<use ../q1/aligned_images_code22.png>
+Package pdftex.def Info: ../q1/aligned_images_code22.png  used on input line 15.
 (pdftex.def)             Requested size: 215.90616pt x 161.92957pt.
-<../Q1/mean_image_code11.png, id=26, 462.528pt x 346.896pt>
-File: ../Q1/mean_image_code11.png Graphic file (type png)
-<use ../Q1/mean_image_code11.png>
-Package pdftex.def Info: ../Q1/mean_image_code11.png  used on input line 21.
+<../q1/mean_image_code11.png, id=67, 462.528pt x 346.896pt>
+File: ../q1/mean_image_code11.png Graphic file (type png)
+<use ../q1/mean_image_code11.png>
+Package pdftex.def Info: ../q1/mean_image_code11.png  used on input line 21.
 (pdftex.def)             Requested size: 215.90616pt x 161.92957pt.
-<../Q1/mean_image_code22.png, id=27, 462.528pt x 346.896pt>
-File: ../Q1/mean_image_code22.png Graphic file (type png)
-<use ../Q1/mean_image_code22.png>
-Package pdftex.def Info: ../Q1/mean_image_code22.png  used on input line 26.
+<../q1/mean_image_code22.png, id=68, 462.528pt x 346.896pt>
+File: ../q1/mean_image_code22.png Graphic file (type png)
+<use ../q1/mean_image_code22.png>
+Package pdftex.def Info: ../q1/mean_image_code22.png  used on input line 26.
 (pdftex.def)             Requested size: 215.90616pt x 161.92957pt.
- [1 <../Q1/hands.png> <../Q1/aligned_images_code11.png> <../Q1/aligned_images_code22.png>]
-<../Q1/variation_1_code22.png, id=42, 1445.4pt x 289.08pt>
-File: ../Q1/variation_1_code22.png Graphic file (type png)
-<use ../Q1/variation_1_code22.png>
-Package pdftex.def Info: ../Q1/variation_1_code22.png  used on input line 31.
+ [1 <../q1/hands.png> <../q1/aligned_images_code11.png> <../q1/aligned_images_code22.png>]
+<../q1/eigenvalues_code11.png, id=82, 462.528pt x 346.896pt>
+File: ../q1/eigenvalues_code11.png Graphic file (type png)
+<use ../q1/eigenvalues_code11.png>
+Package pdftex.def Info: ../q1/eigenvalues_code11.png  used on input line 32.
+(pdftex.def)             Requested size: 215.90616pt x 161.92957pt.
+<../q1/top_3_eigenvalues_code11.png, id=83, 462.528pt x 346.896pt>
+File: ../q1/top_3_eigenvalues_code11.png Graphic file (type png)
+<use ../q1/top_3_eigenvalues_code11.png>
+Package pdftex.def Info: ../q1/top_3_eigenvalues_code11.png  used on input line 37.
+(pdftex.def)             Requested size: 215.90616pt x 161.92957pt.
+ [2 <../q1/mean_image_code11.png> <../q1/mean_image_code22.png> <../q1/eigenvalues_code11.png>]
+<../q1/eigenvalues_code22.png, id=95, 462.528pt x 346.896pt>
+File: ../q1/eigenvalues_code22.png Graphic file (type png)
+<use ../q1/eigenvalues_code22.png>
+Package pdftex.def Info: ../q1/eigenvalues_code22.png  used on input line 43.
+(pdftex.def)             Requested size: 215.90616pt x 161.92957pt.
+<../q1/top_3_eigenvalues_code22.png, id=96, 462.528pt x 346.896pt>
+File: ../q1/top_3_eigenvalues_code22.png Graphic file (type png)
+<use ../q1/top_3_eigenvalues_code22.png>
+Package pdftex.def Info: ../q1/top_3_eigenvalues_code22.png  used on input line 48.
+(pdftex.def)             Requested size: 215.90616pt x 161.92957pt.
+<../q1/variation_1_code22.png, id=97, 1445.4pt x 289.08pt>
+File: ../q1/variation_1_code22.png Graphic file (type png)
+<use ../q1/variation_1_code22.png>
+Package pdftex.def Info: ../q1/variation_1_code22.png  used on input line 53.
 (pdftex.def)             Requested size: 388.62845pt x 77.72623pt.
-<../Q1/variation_2_code22.png, id=43, 1445.4pt x 289.08pt>
-File: ../Q1/variation_2_code22.png Graphic file (type png)
-<use ../Q1/variation_2_code22.png>
-Package pdftex.def Info: ../Q1/variation_2_code22.png  used on input line 36.
+<../q1/variation_2_code22.png, id=98, 1445.4pt x 289.08pt>
+File: ../q1/variation_2_code22.png Graphic file (type png)
+<use ../q1/variation_2_code22.png>
+Package pdftex.def Info: ../q1/variation_2_code22.png  used on input line 58.
 (pdftex.def)             Requested size: 388.62845pt x 77.72623pt.
-<../Q1/variation_3_code22.png, id=44, 1445.4pt x 289.08pt>
-File: ../Q1/variation_3_code22.png Graphic file (type png)
-<use ../Q1/variation_3_code22.png>
-Package pdftex.def Info: ../Q1/variation_3_code22.png  used on input line 41.
+ [3 <../q1/top_3_eigenvalues_code11.png> <../q1/eigenvalues_code22.png> <../q1/top_3_eigenvalues_code22.png>]
+<../q1/variation_3_code22.png, id=109, 1445.4pt x 289.08pt>
+File: ../q1/variation_3_code22.png Graphic file (type png)
+<use ../q1/variation_3_code22.png>
+Package pdftex.def Info: ../q1/variation_3_code22.png  used on input line 63.
 (pdftex.def)             Requested size: 388.62845pt x 77.72623pt.
-<../Q1/variation_1_code11.png, id=45, 1445.4pt x 289.08pt>
-File: ../Q1/variation_1_code11.png Graphic file (type png)
-<use ../Q1/variation_1_code11.png>
-Package pdftex.def Info: ../Q1/variation_1_code11.png  used on input line 46.
+<../q1/variation_1_code11.png, id=110, 1445.4pt x 289.08pt>
+File: ../q1/variation_1_code11.png Graphic file (type png)
+<use ../q1/variation_1_code11.png>
+Package pdftex.def Info: ../q1/variation_1_code11.png  used on input line 68.
 (pdftex.def)             Requested size: 388.62845pt x 77.72623pt.
- [2 <../Q1/mean_image_code11.png> <../Q1/mean_image_code22.png> <../Q1/variation_1_code22.png> <../Q1/variation_2_code22.png>]
-<../Q1/variation_2_code11.png, id=59, 1445.4pt x 289.08pt>
-File: ../Q1/variation_2_code11.png Graphic file (type png)
-<use ../Q1/variation_2_code11.png>
-Package pdftex.def Info: ../Q1/variation_2_code11.png  used on input line 51.
+<../q1/variation_2_code11.png, id=111, 1445.4pt x 289.08pt>
+File: ../q1/variation_2_code11.png Graphic file (type png)
+<use ../q1/variation_2_code11.png>
+Package pdftex.def Info: ../q1/variation_2_code11.png  used on input line 73.
 (pdftex.def)             Requested size: 388.62845pt x 77.72623pt.
-<../Q1/variation_3_code11.png, id=60, 1445.4pt x 289.08pt>
-File: ../Q1/variation_3_code11.png Graphic file (type png)
-<use ../Q1/variation_3_code11.png>
-Package pdftex.def Info: ../Q1/variation_3_code11.png  used on input line 56.
+<../q1/variation_3_code11.png, id=112, 1445.4pt x 289.08pt>
+File: ../q1/variation_3_code11.png Graphic file (type png)
+<use ../q1/variation_3_code11.png>
+Package pdftex.def Info: ../q1/variation_3_code11.png  used on input line 78.
 (pdftex.def)             Requested size: 388.62845pt x 77.72623pt.
-) [3 <../Q1/variation_3_code22.png> <../Q1/variation_1_code11.png> <../Q1/variation_2_code11.png> <../Q1/variation_3_code11.png>] (./main.aux)
+ [4 <../q1/variation_1_code22.png> <../q1/variation_2_code22.png> <../q1/variation_3_code22.png> <../q1/variation_1_code11.png> <../q1/variation_2_code11.png>]
+<../q1/Mean+-2std_Eigenvector_1_code22.png, id=128, 1445.4pt x 289.08pt>
+File: ../q1/Mean+-2std_Eigenvector_1_code22.png Graphic file (type png)
+<use ../q1/Mean+-2std_Eigenvector_1_code22.png>
+Package pdftex.def Info: ../q1/Mean+-2std_Eigenvector_1_code22.png  used on input line 84.
+(pdftex.def)             Requested size: 388.62845pt x 77.72623pt.
+<../q1/Mean+-2std_Eigenvector_2_code22.png, id=129, 1445.4pt x 289.08pt>
+File: ../q1/Mean+-2std_Eigenvector_2_code22.png Graphic file (type png)
+<use ../q1/Mean+-2std_Eigenvector_2_code22.png>
+Package pdftex.def Info: ../q1/Mean+-2std_Eigenvector_2_code22.png  used on input line 89.
+(pdftex.def)             Requested size: 388.62845pt x 77.72623pt.
+<../q1/Mean+-2std_Eigenvector_3_code22.png, id=130, 1445.4pt x 289.08pt>
+File: ../q1/Mean+-2std_Eigenvector_3_code22.png Graphic file (type png)
+<use ../q1/Mean+-2std_Eigenvector_3_code22.png>
+Package pdftex.def Info: ../q1/Mean+-2std_Eigenvector_3_code22.png  used on input line 94.
+(pdftex.def)             Requested size: 388.62845pt x 77.72623pt.
+<../q1/Mean+-2std_Eigenvector_1_code11.png, id=131, 1445.4pt x 289.08pt>
+File: ../q1/Mean+-2std_Eigenvector_1_code11.png Graphic file (type png)
+<use ../q1/Mean+-2std_Eigenvector_1_code11.png>
+Package pdftex.def Info: ../q1/Mean+-2std_Eigenvector_1_code11.png  used on input line 99.
+(pdftex.def)             Requested size: 388.62845pt x 77.72623pt.
+<../q1/Mean+-2std_Eigenvector_2_code11.png, id=132, 1445.4pt x 289.08pt>
+File: ../q1/Mean+-2std_Eigenvector_2_code11.png Graphic file (type png)
+<use ../q1/Mean+-2std_Eigenvector_2_code11.png>
+Package pdftex.def Info: ../q1/Mean+-2std_Eigenvector_2_code11.png  used on input line 104.
+(pdftex.def)             Requested size: 388.62845pt x 77.72623pt.
+<../q1/Mean+-2std_Eigenvector_3_code11.png, id=133, 1445.4pt x 289.08pt>
+File: ../q1/Mean+-2std_Eigenvector_3_code11.png Graphic file (type png)
+<use ../q1/Mean+-2std_Eigenvector_3_code11.png>
+Package pdftex.def Info: ../q1/Mean+-2std_Eigenvector_3_code11.png  used on input line 109.
+(pdftex.def)             Requested size: 388.62845pt x 77.72623pt.
+ [5 <../q1/variation_3_code11.png> <../q1/Mean+-2std_Eigenvector_1_code22.png> <../q1/Mean+-2std_Eigenvector_2_code22.png> <../q1/Mean+-2std_Eigenvector_3_code22.png> <../q1/Mean+-2std_Eigenvector_1_code11.png>]) (./q2/q2.tex
+<../q2/img145_boundary.png, id=149, 462.528pt x 346.896pt>
+File: ../q2/img145_boundary.png Graphic file (type png)
+<use ../q2/img145_boundary.png>
+Package pdftex.def Info: ../q2/img145_boundary.png  used on input line 6.
+(pdftex.def)             Requested size: 215.90616pt x 161.92957pt.
+<../q2/selected_points/001_selected_points.png, id=150, 462.528pt x 346.896pt>
+File: ../q2/selected_points/001_selected_points.png Graphic file (type png)
+<use ../q2/selected_points/001_selected_points.png>
+Package pdftex.def Info: ../q2/selected_points/001_selected_points.png  used on input line 13.
+(pdftex.def)             Requested size: 215.90616pt x 161.92957pt.
+<../q2/selected_points/002_selected_points.png, id=151, 462.528pt x 346.896pt>
+File: ../q2/selected_points/002_selected_points.png Graphic file (type png)
+<use ../q2/selected_points/002_selected_points.png>
+Package pdftex.def Info: ../q2/selected_points/002_selected_points.png  used on input line 18.
+(pdftex.def)             Requested size: 215.90616pt x 161.92957pt.
+ [6 <../q1/Mean+-2std_Eigenvector_2_code11.png> <../q1/Mean+-2std_Eigenvector_3_code11.png> <../q2/img145_boundary.png>]
+<../q2/selected_points/003_selected_points.png, id=164, 462.528pt x 346.896pt>
+File: ../q2/selected_points/003_selected_points.png Graphic file (type png)
+<use ../q2/selected_points/003_selected_points.png>
+Package pdftex.def Info: ../q2/selected_points/003_selected_points.png  used on input line 23.
+(pdftex.def)             Requested size: 215.90616pt x 161.92957pt.
+<../q2/selected_points/004_selected_points.png, id=165, 462.528pt x 346.896pt>
+File: ../q2/selected_points/004_selected_points.png Graphic file (type png)
+<use ../q2/selected_points/004_selected_points.png>
+Package pdftex.def Info: ../q2/selected_points/004_selected_points.png  used on input line 28.
+(pdftex.def)             Requested size: 215.90616pt x 161.92957pt.
+<../q2/selected_points/005_selected_points.png, id=166, 462.528pt x 346.896pt>
+File: ../q2/selected_points/005_selected_points.png Graphic file (type png)
+<use ../q2/selected_points/005_selected_points.png>
+Package pdftex.def Info: ../q2/selected_points/005_selected_points.png  used on input line 33.
+(pdftex.def)             Requested size: 215.90616pt x 161.92957pt.
+ [7 <../q2/selected_points/001_selected_points.png> <../q2/selected_points/002_selected_points.png> <../q2/selected_points/003_selected_points.png>]
+<../q2/boundary_points.png, id=177, 462.528pt x 346.896pt>
+File: ../q2/boundary_points.png Graphic file (type png)
+<use ../q2/boundary_points.png>
+Package pdftex.def Info: ../q2/boundary_points.png  used on input line 38.
+(pdftex.def)             Requested size: 215.90616pt x 161.92957pt.
+<../q2/mean_image_code22.png, id=178, 462.528pt x 346.896pt>
+File: ../q2/mean_image_code22.png Graphic file (type png)
+<use ../q2/mean_image_code22.png>
+Package pdftex.def Info: ../q2/mean_image_code22.png  used on input line 43.
+(pdftex.def)             Requested size: 215.90616pt x 161.92957pt.
+<../q2/mean_image_code11.png, id=179, 462.528pt x 346.896pt>
+File: ../q2/mean_image_code11.png Graphic file (type png)
+<use ../q2/mean_image_code11.png>
+Package pdftex.def Info: ../q2/mean_image_code11.png  used on input line 48.
+(pdftex.def)             Requested size: 215.90616pt x 161.92957pt.
+ [8 <../q2/selected_points/004_selected_points.png> <../q2/selected_points/005_selected_points.png> <../q2/boundary_points.png>]
+<../q2/aligned_images_code22.png, id=191, 462.528pt x 346.896pt>
+File: ../q2/aligned_images_code22.png Graphic file (type png)
+<use ../q2/aligned_images_code22.png>
+Package pdftex.def Info: ../q2/aligned_images_code22.png  used on input line 53.
+(pdftex.def)             Requested size: 215.90616pt x 161.92957pt.
+<../q2/aligned_images_code11.png, id=192, 462.528pt x 346.896pt>
+File: ../q2/aligned_images_code11.png Graphic file (type png)
+<use ../q2/aligned_images_code11.png>
+Package pdftex.def Info: ../q2/aligned_images_code11.png  used on input line 57.
+(pdftex.def)             Requested size: 215.90616pt x 161.92957pt.
+ [9 <../q2/mean_image_code22.png> <../q2/mean_image_code11.png> <../q2/aligned_images_code22.png>]
+<../q2/eigenvalues_code22.png, id=205, 462.528pt x 346.896pt>
+File: ../q2/eigenvalues_code22.png Graphic file (type png)
+<use ../q2/eigenvalues_code22.png>
+Package pdftex.def Info: ../q2/eigenvalues_code22.png  used on input line 63.
+(pdftex.def)             Requested size: 215.90616pt x 161.92957pt.
+<../q2/top_3_eigenvalues_code22.png, id=206, 462.528pt x 346.896pt>
+File: ../q2/top_3_eigenvalues_code22.png Graphic file (type png)
+<use ../q2/top_3_eigenvalues_code22.png>
+Package pdftex.def Info: ../q2/top_3_eigenvalues_code22.png  used on input line 68.
+(pdftex.def)             Requested size: 215.90616pt x 161.92957pt.
+<../q2/eigenvalues_code11.png, id=207, 462.528pt x 346.896pt>
+File: ../q2/eigenvalues_code11.png Graphic file (type png)
+<use ../q2/eigenvalues_code11.png>
+Package pdftex.def Info: ../q2/eigenvalues_code11.png  used on input line 74.
+(pdftex.def)             Requested size: 215.90616pt x 161.92957pt.
+<../q2/top_3_eigenvalues_code11.png, id=208, 462.528pt x 346.896pt>
+File: ../q2/top_3_eigenvalues_code11.png Graphic file (type png)
+<use ../q2/top_3_eigenvalues_code11.png>
+Package pdftex.def Info: ../q2/top_3_eigenvalues_code11.png  used on input line 79.
+(pdftex.def)             Requested size: 215.90616pt x 161.92957pt.
+ [10 <../q2/aligned_images_code11.png> <../q2/eigenvalues_code22.png> <../q2/top_3_eigenvalues_code22.png>]
+<../q2/variation_1_code22.png, id=220, 1445.4pt x 289.08pt>
+File: ../q2/variation_1_code22.png Graphic file (type png)
+<use ../q2/variation_1_code22.png>
+Package pdftex.def Info: ../q2/variation_1_code22.png  used on input line 84.
+(pdftex.def)             Requested size: 388.62845pt x 77.72623pt.
+<../q2/variation_2_code22.png, id=221, 1445.4pt x 289.08pt>
+File: ../q2/variation_2_code22.png Graphic file (type png)
+<use ../q2/variation_2_code22.png>
+Package pdftex.def Info: ../q2/variation_2_code22.png  used on input line 89.
+(pdftex.def)             Requested size: 388.62845pt x 77.72623pt.
+<../q2/variation_3_code22.png, id=222, 1445.4pt x 289.08pt>
+File: ../q2/variation_3_code22.png Graphic file (type png)
+<use ../q2/variation_3_code22.png>
+Package pdftex.def Info: ../q2/variation_3_code22.png  used on input line 94.
+(pdftex.def)             Requested size: 388.62845pt x 77.72623pt.
+<../q2/variation_1_code11.png, id=223, 1445.4pt x 289.08pt>
+File: ../q2/variation_1_code11.png Graphic file (type png)
+<use ../q2/variation_1_code11.png>
+Package pdftex.def Info: ../q2/variation_1_code11.png  used on input line 99.
+(pdftex.def)             Requested size: 388.62845pt x 77.72623pt.
+ [11 <../q2/eigenvalues_code11.png> <../q2/top_3_eigenvalues_code11.png> <../q2/variation_1_code22.png> <../q2/variation_2_code22.png>]
+<../q2/variation_2_code11.png, id=237, 1445.4pt x 289.08pt>
+File: ../q2/variation_2_code11.png Graphic file (type png)
+<use ../q2/variation_2_code11.png>
+Package pdftex.def Info: ../q2/variation_2_code11.png  used on input line 104.
+(pdftex.def)             Requested size: 388.62845pt x 77.72623pt.
+<../q2/variation_3_code11.png, id=238, 1445.4pt x 289.08pt>
+File: ../q2/variation_3_code11.png Graphic file (type png)
+<use ../q2/variation_3_code11.png>
+Package pdftex.def Info: ../q2/variation_3_code11.png  used on input line 109.
+(pdftex.def)             Requested size: 388.62845pt x 77.72623pt.
+<../q2/Mean+-2std_Eigenvector_1_code22.png, id=239, 1445.4pt x 289.08pt>
+File: ../q2/Mean+-2std_Eigenvector_1_code22.png Graphic file (type png)
+<use ../q2/Mean+-2std_Eigenvector_1_code22.png>
+Package pdftex.def Info: ../q2/Mean+-2std_Eigenvector_1_code22.png  used on input line 115.
+(pdftex.def)             Requested size: 388.62845pt x 77.72623pt.
+<../q2/Mean+-2std_Eigenvector_2_code22.png, id=240, 1445.4pt x 289.08pt>
+File: ../q2/Mean+-2std_Eigenvector_2_code22.png Graphic file (type png)
+<use ../q2/Mean+-2std_Eigenvector_2_code22.png>
+Package pdftex.def Info: ../q2/Mean+-2std_Eigenvector_2_code22.png  used on input line 120.
+(pdftex.def)             Requested size: 388.62845pt x 77.72623pt.
+<../q2/Mean+-2std_Eigenvector_3_code22.png, id=241, 1445.4pt x 289.08pt>
+File: ../q2/Mean+-2std_Eigenvector_3_code22.png Graphic file (type png)
+<use ../q2/Mean+-2std_Eigenvector_3_code22.png>
+Package pdftex.def Info: ../q2/Mean+-2std_Eigenvector_3_code22.png  used on input line 125.
+(pdftex.def)             Requested size: 388.62845pt x 77.72623pt.
+ [12 <../q2/variation_3_code22.png> <../q2/variation_1_code11.png> <../q2/variation_2_code11.png> <../q2/variation_3_code11.png> <../q2/Mean+-2std_Eigenvector_1_code22.png>]
+<../q2/Mean+-2std_Eigenvector_1_code11.png, id=257, 1445.4pt x 289.08pt>
+File: ../q2/Mean+-2std_Eigenvector_1_code11.png Graphic file (type png)
+<use ../q2/Mean+-2std_Eigenvector_1_code11.png>
+Package pdftex.def Info: ../q2/Mean+-2std_Eigenvector_1_code11.png  used on input line 130.
+(pdftex.def)             Requested size: 388.62845pt x 77.72623pt.
+<../q2/Mean+-2std_Eigenvector_2_code11.png, id=258, 1445.4pt x 289.08pt>
+File: ../q2/Mean+-2std_Eigenvector_2_code11.png Graphic file (type png)
+<use ../q2/Mean+-2std_Eigenvector_2_code11.png>
+Package pdftex.def Info: ../q2/Mean+-2std_Eigenvector_2_code11.png  used on input line 135.
+(pdftex.def)             Requested size: 388.62845pt x 77.72623pt.
+<../q2/Mean+-2std_Eigenvector_3_code11.png, id=259, 1445.4pt x 289.08pt>
+File: ../q2/Mean+-2std_Eigenvector_3_code11.png Graphic file (type png)
+<use ../q2/Mean+-2std_Eigenvector_3_code11.png>
+Package pdftex.def Info: ../q2/Mean+-2std_Eigenvector_3_code11.png  used on input line 140.
+(pdftex.def)             Requested size: 388.62845pt x 77.72623pt.
+) (./q3/q3.tex [13 <../q2/Mean+-2std_Eigenvector_2_code22.png> <../q2/Mean+-2std_Eigenvector_3_code22.png> <../q2/Mean+-2std_Eigenvector_1_code11.png> <../q2/Mean+-2std_Eigenvector_2_code11.png> <../q2/Mean+-2std_Eigenvector_3_code11.png>]
+<./../q3/output/squared.png, id=279, 867.24pt x 361.35pt>
+File: ./../q3/output/squared.png Graphic file (type png)
+<use ./../q3/output/squared.png>
+Package pdftex.def Info: ./../q3/output/squared.png  used on input line 30.
+(pdftex.def)             Requested size: 410.22038pt x 170.92624pt.
+<./../q3/output/linear.png, id=280, 867.24pt x 361.35pt>
+File: ./../q3/output/linear.png Graphic file (type png)
+<use ./../q3/output/linear.png>
+Package pdftex.def Info: ./../q3/output/linear.png  used on input line 36.
+(pdftex.def)             Requested size: 410.22038pt x 170.92624pt.
+ [14 <./../q3/output/squared.png>]) (./q4/q4.tex
+<../q4/eigenvalues.png, id=291, 462.528pt x 346.896pt>
+File: ../q4/eigenvalues.png Graphic file (type png)
+<use ../q4/eigenvalues.png>
+Package pdftex.def Info: ../q4/eigenvalues.png  used on input line 5.
+(pdftex.def)             Requested size: 215.90616pt x 161.92957pt.
+<../q4/Top 3 Eigenvalues.png, id=292, 462.528pt x 346.896pt>
+File: ../q4/Top 3 Eigenvalues.png Graphic file (type png)
+<use ../q4/Top 3 Eigenvalues.png>
+Package pdftex.def Info: ../q4/Top 3 Eigenvalues.png  used on input line 10.
+(pdftex.def)             Requested size: 215.90616pt x 161.92957pt.
+ [15{/usr/share/texmf/fonts/enc/dvips/cm-super/cm-super-ts1.enc} <./../q3/output/linear.png>]
+<../q4/mean_image.png, id=304, 462.528pt x 346.896pt>
+File: ../q4/mean_image.png Graphic file (type png)
+<use ../q4/mean_image.png>
+Package pdftex.def Info: ../q4/mean_image.png  used on input line 15.
+(pdftex.def)             Requested size: 215.90616pt x 161.92957pt.
+<../q4/mean_image_kpca.png, id=305, 462.528pt x 346.896pt>
+File: ../q4/mean_image_kpca.png Graphic file (type png)
+<use ../q4/mean_image_kpca.png>
+Package pdftex.def Info: ../q4/mean_image_kpca.png  used on input line 20.
+(pdftex.def)             Requested size: 215.90616pt x 161.92957pt.
+<../q4/variation_along_PC_1.png, id=306, 1084.05pt x 361.35pt>
+File: ../q4/variation_along_PC_1.png Graphic file (type png)
+<use ../q4/variation_along_PC_1.png>
+Package pdftex.def Info: ../q4/variation_along_PC_1.png  used on input line 25.
+(pdftex.def)             Requested size: 388.62845pt x 129.54004pt.
+ [16 <../q4/eigenvalues.png> <../q4/Top 3 Eigenvalues.png> <../q4/mean_image.png>]
+<../q4/variation_along_PC_2.png, id=318, 1084.05pt x 361.35pt>
+File: ../q4/variation_along_PC_2.png Graphic file (type png)
+<use ../q4/variation_along_PC_2.png>
+Package pdftex.def Info: ../q4/variation_along_PC_2.png  used on input line 30.
+(pdftex.def)             Requested size: 388.62845pt x 129.54004pt.
+<../q4/eigenvalues_kpca.png, id=319, 462.528pt x 346.896pt>
+File: ../q4/eigenvalues_kpca.png Graphic file (type png)
+<use ../q4/eigenvalues_kpca.png>
+Package pdftex.def Info: ../q4/eigenvalues_kpca.png  used on input line 36.
+(pdftex.def)             Requested size: 215.90616pt x 161.92957pt.
+<../q4/Top 3 Eigenvalues_kpca.png, id=320, 462.528pt x 346.896pt>
+File: ../q4/Top 3 Eigenvalues_kpca.png Graphic file (type png)
+<use ../q4/Top 3 Eigenvalues_kpca.png>
+Package pdftex.def Info: ../q4/Top 3 Eigenvalues_kpca.png  used on input line 41.
+(pdftex.def)             Requested size: 215.90616pt x 161.92957pt.
+ [17 <../q4/mean_image_kpca.png> <../q4/variation_along_PC_1.png> <../q4/variation_along_PC_2.png>]
+<../q4/reconstructed_images/000.png, id=331, 462.528pt x 346.896pt>
+File: ../q4/reconstructed_images/000.png Graphic file (type png)
+<use ../q4/reconstructed_images/000.png>
+Package pdftex.def Info: ../q4/reconstructed_images/000.png  used on input line 47.
+(pdftex.def)             Requested size: 215.90616pt x 161.92957pt.
+<../q4/reconstructed_images_kpca/000_neigs=3.png, id=332, 462.528pt x 346.896pt>
+File: ../q4/reconstructed_images_kpca/000_neigs=3.png Graphic file (type png)
+<use ../q4/reconstructed_images_kpca/000_neigs=3.png>
+Package pdftex.def Info: ../q4/reconstructed_images_kpca/000_neigs=3.png  used on input line 52.
+(pdftex.def)             Requested size: 215.90616pt x 161.92957pt.
+<../q4/reconstructed_images_kpca/000_neigs=5.png, id=333, 462.528pt x 346.896pt>
+File: ../q4/reconstructed_images_kpca/000_neigs=5.png Graphic file (type png)
+<use ../q4/reconstructed_images_kpca/000_neigs=5.png>
+Package pdftex.def Info: ../q4/reconstructed_images_kpca/000_neigs=5.png  used on input line 57.
+(pdftex.def)             Requested size: 215.90616pt x 161.92957pt.
+ [18 <../q4/eigenvalues_kpca.png> <../q4/Top 3 Eigenvalues_kpca.png> <../q4/reconstructed_images/000.png>]
+<../data/anatomicalSegmentationsDistorted/anatomicalSegmentationsDistorted_000.png, id=347, 64.24pt x 64.24pt>
+File: ../data/anatomicalSegmentationsDistorted/anatomicalSegmentationsDistorted_000.png Graphic file (type png)
+<use ../data/anatomicalSegmentationsDistorted/anatomicalSegmentationsDistorted_000.png>
+Package pdftex.def Info: ../data/anatomicalSegmentationsDistorted/anatomicalSegmentationsDistorted_000.png  used on input line 62.
+(pdftex.def)             Requested size: 129.545pt x 129.55595pt.
+<../q4/reconstructed_images/001.png, id=348, 462.528pt x 346.896pt>
+File: ../q4/reconstructed_images/001.png Graphic file (type png)
+<use ../q4/reconstructed_images/001.png>
+Package pdftex.def Info: ../q4/reconstructed_images/001.png  used on input line 67.
+(pdftex.def)             Requested size: 215.90616pt x 161.92957pt.
+<../q4/reconstructed_images_kpca/001_neigs=3.png, id=349, 462.528pt x 346.896pt>
+File: ../q4/reconstructed_images_kpca/001_neigs=3.png Graphic file (type png)
+<use ../q4/reconstructed_images_kpca/001_neigs=3.png>
+Package pdftex.def Info: ../q4/reconstructed_images_kpca/001_neigs=3.png  used on input line 72.
+(pdftex.def)             Requested size: 215.90616pt x 161.92957pt.
+ [19 <../q4/reconstructed_images_kpca/000_neigs=3.png> <../q4/reconstructed_images_kpca/000_neigs=5.png> <../data/anatomicalSegmentationsDistorted/anatomicalSegmentationsDistorted_000.png (PNG copy)>]
+<../q4/reconstructed_images_kpca/001_neigs=5.png, id=359, 462.528pt x 346.896pt>
+File: ../q4/reconstructed_images_kpca/001_neigs=5.png Graphic file (type png)
+<use ../q4/reconstructed_images_kpca/001_neigs=5.png>
+Package pdftex.def Info: ../q4/reconstructed_images_kpca/001_neigs=5.png  used on input line 77.
+(pdftex.def)             Requested size: 215.90616pt x 161.92957pt.
+<../data/anatomicalSegmentationsDistorted/anatomicalSegmentationsDistorted_001.png, id=360, 64.24pt x 64.24pt>
+File: ../data/anatomicalSegmentationsDistorted/anatomicalSegmentationsDistorted_001.png Graphic file (type png)
+<use ../data/anatomicalSegmentationsDistorted/anatomicalSegmentationsDistorted_001.png>
+Package pdftex.def Info: ../data/anatomicalSegmentationsDistorted/anatomicalSegmentationsDistorted_001.png  used on input line 82.
+(pdftex.def)             Requested size: 129.545pt x 129.55595pt.
+<../q4/reconstructed_images/002.png, id=361, 462.528pt x 346.896pt>
+File: ../q4/reconstructed_images/002.png Graphic file (type png)
+<use ../q4/reconstructed_images/002.png>
+Package pdftex.def Info: ../q4/reconstructed_images/002.png  used on input line 87.
+(pdftex.def)             Requested size: 215.90616pt x 161.92957pt.
+ [20 <../q4/reconstructed_images/001.png> <../q4/reconstructed_images_kpca/001_neigs=3.png> <../q4/reconstructed_images_kpca/001_neigs=5.png>]
+<../q4/reconstructed_images_kpca/002_neigs=3.png, id=372, 462.528pt x 346.896pt>
+File: ../q4/reconstructed_images_kpca/002_neigs=3.png Graphic file (type png)
+<use ../q4/reconstructed_images_kpca/002_neigs=3.png>
+Package pdftex.def Info: ../q4/reconstructed_images_kpca/002_neigs=3.png  used on input line 92.
+(pdftex.def)             Requested size: 215.90616pt x 161.92957pt.
+<../q4/reconstructed_images_kpca/002_neigs=5.png, id=373, 462.528pt x 346.896pt>
+File: ../q4/reconstructed_images_kpca/002_neigs=5.png Graphic file (type png)
+<use ../q4/reconstructed_images_kpca/002_neigs=5.png>
+Package pdftex.def Info: ../q4/reconstructed_images_kpca/002_neigs=5.png  used on input line 97.
+(pdftex.def)             Requested size: 215.90616pt x 161.92957pt.
+<../data/anatomicalSegmentationsDistorted/anatomicalSegmentationsDistorted_002.png, id=374, 64.24pt x 64.24pt>
+File: ../data/anatomicalSegmentationsDistorted/anatomicalSegmentationsDistorted_002.png Graphic file (type png)
+<use ../data/anatomicalSegmentationsDistorted/anatomicalSegmentationsDistorted_002.png>
+Package pdftex.def Info: ../data/anatomicalSegmentationsDistorted/anatomicalSegmentationsDistorted_002.png  used on input line 102.
+(pdftex.def)             Requested size: 129.545pt x 129.55595pt.
+ [21 <../data/anatomicalSegmentationsDistorted/anatomicalSegmentationsDistorted_001.png (PNG copy)> <../q4/reconstructed_images/002.png> <../q4/reconstructed_images_kpca/002_neigs=3.png>]
+<../q4/reconstructed_images/003.png, id=384, 462.528pt x 346.896pt>
+File: ../q4/reconstructed_images/003.png Graphic file (type png)
+<use ../q4/reconstructed_images/003.png>
+Package pdftex.def Info: ../q4/reconstructed_images/003.png  used on input line 107.
+(pdftex.def)             Requested size: 215.90616pt x 161.92957pt.
+<../q4/reconstructed_images_kpca/003_neigs=3.png, id=385, 462.528pt x 346.896pt>
+File: ../q4/reconstructed_images_kpca/003_neigs=3.png Graphic file (type png)
+<use ../q4/reconstructed_images_kpca/003_neigs=3.png>
+Package pdftex.def Info: ../q4/reconstructed_images_kpca/003_neigs=3.png  used on input line 112.
+(pdftex.def)             Requested size: 215.90616pt x 161.92957pt.
+<../q4/reconstructed_images_kpca/003_neigs=5.png, id=386, 462.528pt x 346.896pt>
+File: ../q4/reconstructed_images_kpca/003_neigs=5.png Graphic file (type png)
+<use ../q4/reconstructed_images_kpca/003_neigs=5.png>
+Package pdftex.def Info: ../q4/reconstructed_images_kpca/003_neigs=5.png  used on input line 117.
+(pdftex.def)             Requested size: 215.90616pt x 161.92957pt.
+ [22 <../q4/reconstructed_images_kpca/002_neigs=5.png> <../data/anatomicalSegmentationsDistorted/anatomicalSegmentationsDistorted_002.png (PNG copy)> <../q4/reconstructed_images/003.png>]
+<../data/anatomicalSegmentationsDistorted/anatomicalSegmentationsDistorted_003.png, id=396, 64.24pt x 64.24pt>
+File: ../data/anatomicalSegmentationsDistorted/anatomicalSegmentationsDistorted_003.png Graphic file (type png)
+<use ../data/anatomicalSegmentationsDistorted/anatomicalSegmentationsDistorted_003.png>
+Package pdftex.def Info: ../data/anatomicalSegmentationsDistorted/anatomicalSegmentationsDistorted_003.png  used on input line 122.
+(pdftex.def)             Requested size: 129.545pt x 129.55595pt.
+<../q4/reconstructed_images/004.png, id=397, 462.528pt x 346.896pt>
+File: ../q4/reconstructed_images/004.png Graphic file (type png)
+<use ../q4/reconstructed_images/004.png>
+Package pdftex.def Info: ../q4/reconstructed_images/004.png  used on input line 127.
+(pdftex.def)             Requested size: 215.90616pt x 161.92957pt.
+<../q4/reconstructed_images_kpca/004_neigs=3.png, id=398, 462.528pt x 346.896pt>
+File: ../q4/reconstructed_images_kpca/004_neigs=3.png Graphic file (type png)
+<use ../q4/reconstructed_images_kpca/004_neigs=3.png>
+Package pdftex.def Info: ../q4/reconstructed_images_kpca/004_neigs=3.png  used on input line 132.
+(pdftex.def)             Requested size: 215.90616pt x 161.92957pt.
+ [23 <../q4/reconstructed_images_kpca/003_neigs=3.png> <../q4/reconstructed_images_kpca/003_neigs=5.png> <../data/anatomicalSegmentationsDistorted/anatomicalSegmentationsDistorted_003.png (PNG copy)>]
+<../q4/reconstructed_images_kpca/004_neigs=5.png, id=409, 462.528pt x 346.896pt>
+File: ../q4/reconstructed_images_kpca/004_neigs=5.png Graphic file (type png)
+<use ../q4/reconstructed_images_kpca/004_neigs=5.png>
+Package pdftex.def Info: ../q4/reconstructed_images_kpca/004_neigs=5.png  used on input line 137.
+(pdftex.def)             Requested size: 215.90616pt x 161.92957pt.
+<../data/anatomicalSegmentationsDistorted/anatomicalSegmentationsDistorted_004.png, id=410, 64.24pt x 64.24pt>
+File: ../data/anatomicalSegmentationsDistorted/anatomicalSegmentationsDistorted_004.png Graphic file (type png)
+<use ../data/anatomicalSegmentationsDistorted/anatomicalSegmentationsDistorted_004.png>
+Package pdftex.def Info: ../data/anatomicalSegmentationsDistorted/anatomicalSegmentationsDistorted_004.png  used on input line 142.
+(pdftex.def)             Requested size: 129.545pt x 129.55595pt.
+ [24 <../q4/reconstructed_images/004.png> <../q4/reconstructed_images_kpca/004_neigs=3.png> <../q4/reconstructed_images_kpca/004_neigs=5.png>]) [25 <../data/anatomicalSegmentationsDistorted/anatomicalSegmentationsDistorted_004.png (PNG copy)>] (./main.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
  ***********
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: E5AD42441B852FDD21078C5838893A48;96.
+(rerunfilecheck)             Checksum: B5C821E2F92BFC3E5267CD8F3A6294C6;1586.
 Package logreq Info: Writing requests to 'main.run.xml'.
 \openout1 = `main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 31611 strings out of 474222
- 633555 string characters out of 5748733
- 1929975 words of memory out of 5000000
- 53430 multiletter control sequences out of 15000+600000
- 564279 words of font info for 59 fonts, out of 8000000 for 9000
+ 32240 strings out of 474222
+ 657149 string characters out of 5748733
+ 1935975 words of memory out of 5000000
+ 53931 multiletter control sequences out of 15000+600000
+ 566620 words of font info for 69 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 84i,11n,93p,751b,803s stack positions out of 10000i,1000n,20000p,200000b,200000s
-</usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr17.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsl10.pfb>
-Output written on main.pdf (4 pages, 1519237 bytes).
+ 84i,12n,93p,751b,803s stack positions out of 10000i,1000n,20000p,200000b,200000s
+</usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi5.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr17.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsl10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfrm1000.pfb>
+Output written on main.pdf (26 pages, 6753221 bytes).
 PDF statistics:
- 106 PDF objects out of 1000 (max. 8388607)
- 65 compressed objects within 1 object stream
- 21 named destinations out of 1000 (max. 500000)
- 76 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 522 PDF objects out of 1000 (max. 8388607)
+ 309 compressed objects within 4 object streams
+ 133 named destinations out of 1000 (max. 500000)
+ 475 words of extra memory for PDF output out of 10000 (max. 10000000)
 
